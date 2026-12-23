@@ -1,3 +1,61 @@
+# HLPL2 lab test practice: volcano
+
+> Practice version of the lab retake sheet. The real exam uses its own server and Uploader; here you clone this repository instead and work locally.
+
+## Workflow
+
+1. Clone this project using IntelliJ IDEA's integrated VCS support (File > New > Project from Version Control).
+1. **Set** a JDK 25 environment for the project. Check your JDK (SDK) version via File > Project Structure.
+1. **Check** whether the *Lombok* plugin is enabled via Help > "Find action" > Plugins. Also enable annotation processing (Settings > Build, Execution, Deployment > Compiler > Annotation Processors).
+1. **Implement** your solution in the package `volcano` (see Exercise 01 below).
+1. **Run** the `main()` method of your `VolcanoRepository` class to check that the JSON document can be read and printed.
+
+Do not modify the `base` package and `data.json`.
+
+## Highlights of the Announcement
+
+This section summarizes the essential rules of the official announcement.
+
+### Minimum requirement
+
+1. The solution must be compiled using JDK 25.
+1. You **must** use the given identifiers: the package's name, the names of the top-level class, the static nested class, the enum, the repository class, and the fields. A missing or differently named class makes the solution uncompilable for the tests, and a differently named field makes the JSON document unreadable.
+1. The repository class extends the `Repository` class, implements the `Queries` interface (type parameters: your top-level class, your static nested class, your enum), defines the parameterless constructor, and defines the `main()` method that instantiates the class, reading and printing the given JSON document.
+1. All the classes must be declared with the given types (top-level, static nested, enum) and annotated using *Lombok*. It is impossible to replace *Lombok*'s annotations by manually added methods.
+1. Only the *Lombok* and *Jackson* annotations allowed by the Announcement can be used. `@JsonProperty` can be used only (and must be used) on the enum constants.
+1. The original `Queries` interface and `Repository` class are used for testing: changing them has no effect or results in a syntax error.
+1. At most five (5) penalty points must be scored.
+
+### Queries
+
+1. The methods are named `query1()` ... `query6()`: the task is given only by the documentation comment, including the sorting criteria, the result in the case of a tie, and the result if there is none (`null` or the given exception).
+1. A query is **perfect** if it passes all the unit tests (several arguments and an empty repository) and follows all the instructions. Grade: two (2) perfect queries are needed to pass; 2, 3, 4, and 5-6 perfect queries mean the grades 2, 3, 4, and 5.
+1. Use loops and conditions only: streams, lambda expressions, method references, and any other functional programming tool are forbidden.
+1. `getAll()` returns an unmodifiable `List`: create a new collection for the result, and do not modify the objects either.
+
+### Penalty points
+
+| Type of mistake | Penalty point(s) / occurrence |
+|---|---|
+| Any mandatory step fails | 100 points |
+| A wrong identifier | 2 points |
+| A *Lombok*-generated method is missing | 4 points |
+| A forbidden *Lombok*-generated method is present | 4 points |
+| A *Lombok*-generated method has a wrong body | 2 points |
+| A *Lombok*-generated method has a wrong visibility | 2 points |
+| A wrong/missing manual modifier | 1 points |
+| Raw usage of the `Comparable` or `Comparator` interface | 3 points |
+
+Footnotes:
+
+1. A field of a wrong type (e.g. `String` instead of `int`, or a list instead of an array) counts as a wrong identifier. Wrapper types cannot be used for the fields.
+1. Each *Lombok*-generated method counts separately. A method is forbidden if the instructions do not ask for it (e.g. a setter of an immutable class). Wrong `hashCode()` and `equals()` methods count as one.
+1. Each raw usage of `Comparable` or `Comparator` counts separately.
+
+---
+
+# Exercise 01
+
 ## The input
 
 You will read a JSON document containing an array of *volcano* objects.
@@ -80,14 +138,6 @@ Implement the `base.Queries<T, U, V>` interface by the `VolcanoRepository` class
 1. Provide the class `Volcano` as the value for the parameter `T`.
 1. Provide the class `Volcano.Eruption` as the value for the parameter `U`.
 1. Provide the enum class `Volcano.Type` as the value for the parameter `V`.
-
-## Rules
-
-1. The solution must be compiled using JDK 25. Open the project in IntelliJ IDEA with the *Lombok* plugin enabled.
-1. Do not modify the `base` package and `data.json`.
-1. Use loops and conditions only: streams, lambda expressions, method references, and any other functional programming tool are forbidden.
-1. `getAll()` returns an unmodifiable list: create a new collection for the result, and do not modify the objects either.
-1. Only the *Lombok* annotations can be used (`@JsonProperty` can be used only on the enum constants).
 
 ## Disclaimer
 
