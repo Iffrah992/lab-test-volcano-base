@@ -1,0 +1,20 @@
+[
+  {"code": "HU101", "origin": "Budapest", "destination": "London", "aircraft": "Airbus A320", "distance": 1450, "delayed": false, "price": 189.99,
+   "passengers": [{"passport": "HU-1", "name": "Anna Kiss", "age": 34, "baggage": 18.5}, {"passport": "HU-2", "name": "Bela Nagy", "age": 67, "baggage": 23.0}, {"passport": "HU-3", "name": "Cili Toth", "age": 29, "baggage": 12.0}]},
+  {"code": "HU102", "origin": "Budapest", "destination": "Paris", "aircraft": "Boeing 737", "distance": 1240, "delayed": true, "price": 159.5,
+   "passengers": [{"passport": "HU-4", "name": "Dani Szabo", "age": 45, "baggage": 20.5}, {"passport": "HU-5", "name": "Edit Varga", "age": 67, "baggage": 25.0}]},
+  {"code": "LH200", "origin": "Berlin", "destination": "London", "aircraft": "Airbus A320", "distance": 930, "delayed": true, "price": 129.0,
+   "passengers": [{"passport": "LH-1", "name": "Franz Weber", "age": 52, "baggage": 15.0}]},
+  {"code": "LH201", "origin": "Berlin", "destination": "Rome", "aircraft": "Airbus A350", "distance": 1180, "delayed": false, "price": 210.0,
+   "passengers": []},
+  {"code": "AF300", "origin": "Paris", "destination": "London", "aircraft": "Embraer E190", "distance": 340, "delayed": true, "price": 99.99,
+   "passengers": [{"passport": "AF-1", "name": "Gina Rossi", "age": 41, "baggage": 22.5}, {"passport": "AF-2", "name": "Hugo Martin", "age": 23, "baggage": 9.0}]},
+  {"code": "AF301", "origin": "Paris", "destination": "Rome", "aircraft": "ATR 72", "distance": 1100, "delayed": false, "price": 140.0,
+   "passengers": [{"passport": "AF-3", "name": "Ivan Petrov", "age": 38, "baggage": 30.0}]},
+  {"code": "BA400", "origin": "London", "destination": "Budapest", "aircraft": "Boeing 737", "distance": 1450, "delayed": false, "price": 175.0,
+   "passengers": [{"passport": "BA-1", "name": "Jane Smith", "age": 60, "baggage": 19.0}, {"passport": "BA-2", "name": "Kevin Brown", "age": 33, "baggage": 16.5}, {"passport": "BA-3", "name": "Lara Green", "age": 28, "baggage": 21.0}]},
+  {"code": "BA401", "origin": "London", "destination": "Berlin", "aircraft": "Airbus A320", "distance": 930, "delayed": true, "price": 120.0,
+   "passengers": [{"passport": "BA-4", "name": "Mark White", "age": 52, "baggage": 14.0}]},
+  {"code": "RY500", "origin": "Rome", "destination": "London", "aircraft": "ATR 72", "distance": 1430, "delayed": false, "price": 89.0,
+   "passengers": []}
+]

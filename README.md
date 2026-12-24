@@ -150,3 +150,4 @@ In this exercise sheet, ChatGPT and/or Claude generated the content of the sampl
 ## More exercises
 
 - [exercise-02-library](exercise-02-library/README.md): a different example (books, loans, genres). It is a separate Maven project: open the `exercise-02-library` folder in IntelliJ (File > Open).
+- [exercise-03-flight](exercise-03-flight/README.md): another example (flights, passengers, aircraft). Also a separate Maven project: open the `exercise-03-flight` folder in IntelliJ (File > Open).
