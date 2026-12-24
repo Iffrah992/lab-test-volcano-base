@@ -1,0 +1,22 @@
+[
+  {"isbn": "978-0-01", "title": "The Last Starship", "author": "Ana Rivera", "genre": "Science Fiction", "pages": 412, "published": 2019, "available": true,
+   "loans": [{"loanId": "L-101", "member": "alice", "year": 2021, "days": 14}, {"loanId": "L-102", "member": "bob", "year": 2022, "days": 21}]},
+  {"isbn": "978-0-02", "title": "Dragons of the North", "author": "Ana Rivera", "genre": "Fantasy", "pages": 560, "published": 2015, "available": false,
+   "loans": [{"loanId": "L-103", "member": "carol", "year": 2020, "days": 28}]},
+  {"isbn": "978-0-03", "title": "The Quiet Detective", "author": "Ben Foster", "genre": "Mystery", "pages": 298, "published": 2019, "available": true,
+   "loans": []},
+  {"isbn": "978-0-04", "title": "Empires Rise and Fall", "author": "Clara Wu", "genre": "History", "pages": 640, "published": 2010, "available": true,
+   "loans": [{"loanId": "L-104", "member": "alice", "year": 2018, "days": 28}, {"loanId": "L-105", "member": "dave", "year": 2019, "days": 7}]},
+  {"isbn": "978-0-05", "title": "Orbit Zero", "author": "Ben Foster", "genre": "Science Fiction", "pages": 305, "published": 2022, "available": true,
+   "loans": [{"loanId": "L-106", "member": "bob", "year": 2023, "days": 14}]},
+  {"isbn": "978-0-06", "title": "The Glass Key", "author": "Ben Foster", "genre": "Mystery", "pages": 351, "published": 2012, "available": false,
+   "loans": [{"loanId": "L-107", "member": "alice", "year": 2016, "days": 21}, {"loanId": "L-108", "member": "carol", "year": 2017, "days": 28}]},
+  {"isbn": "978-0-07", "title": "Realm of Ash", "author": "Clara Wu", "genre": "Fantasy", "pages": 488, "published": 2019, "available": true,
+   "loans": []},
+  {"isbn": "978-0-08", "title": "Roman Roads", "author": "Clara Wu", "genre": "History", "pages": 275, "published": 2015, "available": false,
+   "loans": [{"loanId": "L-109", "member": "dave", "year": 2021, "days": 14}]},
+  {"isbn": "978-0-09", "title": "Starlight Protocol", "author": "Ana Rivera", "genre": "Science Fiction", "pages": 412, "published": 2022, "available": true,
+   "loans": [{"loanId": "L-110", "member": "carol", "year": 2024, "days": 28}]},
+  {"isbn": "978-0-10", "title": "Midnight Ledger", "author": "Dan Okoye", "genre": "Mystery", "pages": 330, "published": 2012, "available": true,
+   "loans": []}
+]

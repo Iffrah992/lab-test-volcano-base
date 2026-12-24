@@ -144,3 +144,9 @@ Implement the `base.Queries<T, U, V>` interface by the `VolcanoRepository` class
 <div class="alert alert-info">
 In this exercise sheet, ChatGPT and/or Claude generated the content of the sample JSON document, and the data is fictional. Thus, we do not have any responsibility for containing unreal examples.
 </div>
+
+---
+
+## More exercises
+
+- [exercise-02-library](exercise-02-library/README.md): a different example (books, loans, genres). It is a separate Maven project: open the `exercise-02-library` folder in IntelliJ (File > Open).
